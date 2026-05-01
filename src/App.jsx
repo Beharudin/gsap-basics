@@ -1,5 +1,6 @@
 import GsapFrom from "./components/GsapFrom";
 import GsapFromTo from "./components/GsapFromTo";
+import GsapScrollTrigger from "./components/GsapScrollTrigger";
 import GsapStagger from "./components/GsapStagger";
 import GsapTimeline from "./components/GsapTimeline";
 import GsapTo from "./components/GsapTo";
@@ -11,7 +12,8 @@ function App() {
       <GsapFrom /> */}
       {/* <GsapFromTo /> */}
       {/* <GsapTimeline /> */}
-      <GsapStagger />
+      {/* <GsapStagger /> */}
+      <GsapScrollTrigger />
     </div>
   );
 }
